@@ -11,7 +11,7 @@ const Favorites = ({ token }) => {
       setLoading(true);
       // Use the correct endpoint: /api/auth/favorites
       axios
-        .get('http://localhost:5000/api/auth/favorites', {
+        .get('https://backendmovie-2hs5.onrender.com/api/auth/favorites', {
           headers: { Authorization: `Bearer ${token}` },
         })
         .then((response) => {
@@ -41,7 +41,7 @@ const Favorites = ({ token }) => {
       const fetchMovieDetails = async () => {
         try {
           const moviePromises = favorites.map((movieId) =>
-            axios.get(`http://localhost:5000/api/movies/${movieId}`, {
+            axios.get(`https://backendmovie-2hs5.onrender.com/api/movies/${movieId}`, {
               headers: { Authorization: `Bearer ${token}` },
             })
           );

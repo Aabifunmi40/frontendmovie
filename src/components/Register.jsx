@@ -11,7 +11,7 @@ const Register = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/auth/register', { email, password }); // match backend
+      await axios.post('https://backendmovie-2hs5.onrender.com/api/auth/register', { email, password }); // match backend
       setError('Registration successful, please login');
       setTimeout(() => navigate('/login'), 1000);
     } catch (err) {

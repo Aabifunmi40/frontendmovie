@@ -71,7 +71,7 @@ const MovieSearch = ({ token }) => {
     if (!token) return;
     try {
       const res = await axios.post(
-        'http://localhost:5000/api/auth/favorites',
+        'https://backendmovie-2hs5.onrender.com/api/auth/favorites',
         { movieId },
         { headers: { Authorization: `Bearer ${token}` } }
       );

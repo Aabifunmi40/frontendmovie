@@ -11,7 +11,7 @@ const Login = ({ onLogin }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await axios.post('http://localhost:5000/api/auth/login', { email, password }); // match backend
+      const response = await axios.post('https://backendmovie-2hs5.onrender.com/api/auth/login', { email, password }); // match backend
       onLogin(response.data.token);
       navigate('/');
     } catch (err) {

@@ -32,7 +32,7 @@ const MovieDetail = ({ token }) => {
     if (token && id) {
       setLoading(true);
       axios
-        .get(`http://localhost:5000/api/movies/${id}`, {
+        .get(`https://backendmovie-2hs5.onrender.com/api/movies/${id}`, {
           headers: { Authorization: `Bearer ${token}` },
         })
         .then((response) => {
